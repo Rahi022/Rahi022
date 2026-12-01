@@ -205,32 +205,60 @@ I enjoy building intelligent applications, developing scalable backend systems, 
 
 ---
 
-## 🏆 Certifications
+## 🏆 Certifications & Credentials
 
-- IBM – Make Agentic AI Work for You
-- IBM SkillsBuild – Artificial Intelligence Fundamentals
-- Cisco – Python Essentials 2
-- Postman – API Fundamentals Student Expert
+- 🧠 **IBM SkillsBuild Applied AI Internship** — AICTE × CSRBOX
+- 💻 **MERN Stack Internship** — EY GDS × AICTE
+- 🤖 **Make Agentic AI Work for You** — IBM
+- 🧠 **Artificial Intelligence Fundamentals** — IBM SkillsBuild
+- 📐 **Computer Graphics** — NPTEL
+- 🔌 **Postman API Fundamentals Student Expert** — Postman
+- 🎨 **Social Impact Design Intern** — InAmigos Foundation
+- 🖌️ **Canva Essentials** — Canva
 
 ---
 
-## 📊 GitHub Statistics
+
+---
+
+## 📊 GitHub Statistics & Developer Activity
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Rahi022&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+### 🚀 My GitHub Overview
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rahi022&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Rahi022&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github&custom_title=Rahi's%20GitHub%20Stats" />
 
-<br/><br/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rahi022&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&custom_title=Most%20Used%20Languages" />
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Rahi022&theme=tokyonight&hide_border=true" />
+<br/>
 
-<br/><br/>
+### 🔥 Contribution Streak
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rahi022&theme=tokyo-night&hide_border=true"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=Rahi022&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D"/>
+
+<br/>
+
+### 📈 Contribution Activity
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rahi022&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=ffffff&area=true&hide_border=true&custom_title=My%20Contribution%20Graph"/>
 
 </div>
+
+### 📌 Understanding My GitHub Stats
+
+| Metric | Meaning |
+|---|---|
+| ⭐ Stars | Stars received by your repositories |
+| 💻 Commits | Code changes committed |
+| 🔀 Pull Requests | Contributions submitted through PRs |
+| 🐛 Issues | Issues created across repositories |
+| 🌍 Contributions | Contributions to other repositories |
+| 🔥 Streak | Consecutive days with qualifying contributions |
+| 💡 Top Languages | Languages detected in your repositories |
+
+</div>
+
 
 ---
 
