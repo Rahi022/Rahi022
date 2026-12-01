@@ -1,45 +1,46 @@
-<!--
-**Rahi022/Rahi022** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-<!-- ================= HEADER ================= -->
+<!-- ================= PROFILE HEADER ================= -->
 
 <div align="center">
 
+<!-- ORIGINAL ANIMATED HEADER - UNCHANGED -->
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=RAHI%20PATEL&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20Developer%20%7C%20Full%20Stack%20Developer&descAlignY=60&descSize=17" width="100%"/>
+
+<!-- ORIGINAL TYPING ANIMATION - UNCHANGED -->
 
 <a href="https://git.io/typing-svg">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Intelligent+Applications;Exploring+AI%2FML+%26+Generative+AI;Developing+Scalable+Full+Stack+Solutions;Turning+Ideas+Into+Real+World+Projects" alt="Typing SVG"/>
 </a>
 
-<p>
+<br/>
+
 <a href="https://github.com/Rahi022">
-<img src="https://img.shields.io/badge/GitHub-Rahi022-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-Rahi022-101827?style=for-the-badge&logo=github&logoColor=A78BFA"/>
 </a>
+
 <a href="https://www.linkedin.com/in/rahi-patel-277637318">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
-<img src="https://img.shields.io/badge/Location-India-138808?style=for-the-badge&logo=googlemaps&logoColor=white"/>
-</p>
+
+<img src="https://img.shields.io/badge/Location-India-101827?style=for-the-badge&logo=googlemaps&logoColor=22D3EE"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/AI%2FML-A78BFA?style=flat-square"/>
+<img src="https://img.shields.io/badge/FULL_STACK-22D3EE?style=flat-square&logoColor=black"/>
+<img src="https://img.shields.io/badge/GENERATIVE_AI-FB7185?style=flat-square"/>
+<img src="https://img.shields.io/badge/OPEN_TO_LEARNING-FBBF24?style=flat-square&logoColor=black"/>
 
 </div>
 
 ---
 
+<!-- ================= ABOUT ME ================= -->
+
 ## 👨‍💻 About Me
 
-I'm **Rahi Patel**, a Computer Science & Engineering student specializing in Artificial Intelligence and Machine Learning at GSFC University.
+I'm **Rahi Patel**, a Computer Science & Engineering student specializing in Artificial Intelligence and Machine Learning at **GSFC University**.
 
 I enjoy building intelligent applications, developing scalable backend systems, and transforming ideas into practical software solutions.
 
@@ -52,13 +53,17 @@ I enjoy building intelligent applications, developing scalable backend systems, 
 
 ---
 
+<!-- ================= TECH STACK ================= -->
+
 ## 🛠️ Tech Stack & Tools
 
 ### 💻 Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,java,javascript,typescript,sql"/>
+<img src="https://skillicons.dev/icons?i=python,java,javascript,typescript"/>
 </p>
+
+<img src="https://img.shields.io/badge/SQL-101827?style=for-the-badge&logo=postgresql&logoColor=22D3EE"/>
 
 ### 🎨 Frontend Development
 
@@ -81,14 +86,15 @@ I enjoy building intelligent applications, developing scalable backend systems, 
 ### 🤖 AI / ML & Data Analytics
 
 <p>
-<img src="https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LLMs-000000?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Generative_AI-101827?style=for-the-badge&logoColor=A78BFA"/>
+<img src="https://img.shields.io/badge/LLMs-101827?style=for-the-badge&logoColor=22D3EE"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-101827?style=for-the-badge&logo=scikitlearn&logoColor=FBBF24"/>
+<img src="https://img.shields.io/badge/OpenCV-101827?style=for-the-badge&logo=opencv&logoColor=FB7185"/>
+<img src="https://img.shields.io/badge/Pandas-101827?style=for-the-badge&logo=pandas&logoColor=A78BFA"/>
+<img src="https://img.shields.io/badge/NumPy-101827?style=for-the-badge&logo=numpy&logoColor=22D3EE"/>
+<img src="https://img.shields.io/badge/Google_Gemini-101827?style=for-the-badge&logo=googlegemini&logoColor=A78BFA"/>
+<img src="https://img.shields.io/badge/Power_BI-101827?style=for-the-badge&logo=powerbi&logoColor=FBBF24"/>
+<img src="https://img.shields.io/badge/YOLOv8-101827?style=for-the-badge&logoColor=FB7185"/>
 </p>
 
 ### 🔧 Developer Tools
@@ -99,13 +105,15 @@ I enjoy building intelligent applications, developing scalable backend systems, 
 
 ---
 
+<!-- ================= PROJECTS ================= -->
+
 ## 🚀 Featured Projects
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 📊 BrandPulse AI
+<h3>📊 BrandPulse AI</h3>
 
 **Customer Voice & Product Intelligence**
 
@@ -114,14 +122,18 @@ I enjoy building intelligent applications, developing scalable backend systems, 
 - TF-IDF review search
 - Interactive analytics dashboard
 
-`Python` `Pandas` `Scikit-learn` `Streamlit` `Plotly`
+**Technologies**
 
-[🔗 View Repository](https://github.com/Rahi022/BrandPulse-AI)
+`Python` `Pandas` `Scikit-learn` `Streamlit` `Plotly` `SQLite`
+
+<a href="https://github.com/Rahi022/BrandPulse-AI">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-101827?style=for-the-badge&logo=github&logoColor=A78BFA"/>
+</a>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🎨 DesignDNA
+<h3>🎨 DesignDNA</h3>
 
 **AI-Powered Design Intelligence**
 
@@ -130,17 +142,21 @@ I enjoy building intelligent applications, developing scalable backend systems, 
 - Image processing
 - Authentication and design history
 
+**Technologies**
+
 `Next.js` `TypeScript` `FastAPI` `OpenCV` `Gemini`
 
-[🔗 View Repository](https://github.com/Rahi022/DesignDNA)
+<a href="https://github.com/Rahi022/DesignDNA">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-101827?style=for-the-badge&logo=github&logoColor=22D3EE"/>
+</a>
 
 </td>
 </tr>
 
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🤖 Career Guide AI
+<h3>🤖 Career Guide AI</h3>
 
 **AI-Powered Career Guidance**
 
@@ -149,14 +165,18 @@ I enjoy building intelligent applications, developing scalable backend systems, 
 - AI-powered guidance
 - REST API integration
 
+**Technologies**
+
 `React` `Vite` `FastAPI` `Python`
 
-[🔗 View Repository](https://github.com/Rahi022/Career-Guide-AI-by-Rahi-Patel)
+<a href="https://github.com/Rahi022/Career-Guide-AI-by-Rahi-Patel">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-101827?style=for-the-badge&logo=github&logoColor=FB7185"/>
+</a>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🎵 VIBEZ
+<h3>🎵 VIBEZ</h3>
 
 **Full-Stack Music Streaming Application**
 
@@ -165,17 +185,21 @@ I enjoy building intelligent applications, developing scalable backend systems, 
 - Pinned features
 - Responsive user interface
 
+**Technologies**
+
 `MongoDB` `Express` `React` `Node.js`
 
-[🔗 View Repository](https://github.com/Rahi022/Final-VIBEZ)
+<a href="https://github.com/Rahi022/Final-VIBEZ">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-101827?style=for-the-badge&logo=github&logoColor=FBBF24"/>
+</a>
 
 </td>
 </tr>
 
 <tr>
-<td colspan="2">
+<td colspan="2" valign="top">
 
-### 📚 SmartLib
+<h3>📚 SmartLib</h3>
 
 **AI-Powered Library Management System**
 
@@ -184,15 +208,21 @@ I enjoy building intelligent applications, developing scalable backend systems, 
 - RFID hardware integration
 - Database-connected library management
 
+**Technologies**
+
 `YOLOv8` `OpenCV` `OCR` `Flask` `Spring Boot` `MySQL` `ESP32`
 
-[🔗 View Repository](https://github.com/Rahi022/SmartLib-AI-Powered-Library-Management-System)
+<a href="https://github.com/Rahi022/SmartLib-AI-Powered-Library-Management-System">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-101827?style=for-the-badge&logo=github&logoColor=22D3EE"/>
+</a>
 
 </td>
 </tr>
 </table>
 
 ---
+
+<!-- ================= EXPERIENCE ================= -->
 
 ## 💼 Internship Experience
 
@@ -205,21 +235,39 @@ I enjoy building intelligent applications, developing scalable backend systems, 
 
 ---
 
+<!-- ================= CERTIFICATIONS ================= -->
+
 ## 🏆 Certifications & Credentials
 
-- 🧠 **IBM SkillsBuild Applied AI Internship** — AICTE × CSRBOX
-- 💻 **MERN Stack Internship** — EY GDS × AICTE
-- 🤖 **Make Agentic AI Work for You** — IBM
-- 🧠 **Artificial Intelligence Fundamentals** — IBM SkillsBuild
-- 📐 **Computer Graphics** — NPTEL
-- 🔌 **Postman API Fundamentals Student Expert** — Postman
-- 🎨 **Social Impact Design Intern** — InAmigos Foundation
-- 🖌️ **Canva Essentials** — Canva
+<p>
+<img src="https://img.shields.io/badge/IBM-A78BFA?style=flat-square"/>
+<img src="https://img.shields.io/badge/AICTE-22D3EE?style=flat-square"/>
+<img src="https://img.shields.io/badge/NPTEL-FB7185?style=flat-square"/>
+<img src="https://img.shields.io/badge/POSTMAN-FBBF24?style=flat-square"/>
+</p>
+
+1. 🧠 **IBM SkillsBuild Applied AI Internship** — AICTE × CSRBOX
+2. 💻 **MERN Stack Internship** — EY GDS × AICTE
+3. 🤖 **Make Agentic AI Work for You** — IBM
+4. 🧠 **Artificial Intelligence Fundamentals** — IBM SkillsBuild
+5. 📐 **Computer Graphics** — NPTEL
+6. 🔌 **Postman API Fundamentals Student Expert** — Postman
+7. 🎨 **Social Impact Design Intern** — InAmigos Foundation
+8. 🖌️ **Canva Essentials** — Canva
 
 ---
 
+<!-- ================= EDUCATION ================= -->
+
+## 🎓 Education
+
+**B.Tech – Computer Science & Engineering (AI/ML)**
+
+GSFC University, Vadodara | 2023–2027
 
 ---
+
+<!-- ================= GITHUB STATISTICS ================= -->
 
 ## 📊 GitHub Statistics & Developer Activity
 
@@ -227,40 +275,49 @@ I enjoy building intelligent applications, developing scalable backend systems, 
 
 ### 🚀 My GitHub Overview
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Rahi022&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github&custom_title=Rahi's%20GitHub%20Stats" />
+<img width="49%" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Statistics"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rahi022&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&custom_title=Most%20Used%20Languages" />
+<img width="49%" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Most Used Languages"/>
+
+<br/>
+
+### 💻 Programming Languages
+
+<img width="49%" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most Used Commit Languages"/>
+
+<img width="49%" src="./profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive Time"/>
 
 <br/>
 
 ### 🔥 Contribution Streak
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Rahi022&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=Rahi022&theme=tokyonight&hide_border=true&background=101827&ring=A78BFA&fire=FB7185&currStreakLabel=22D3EE&sideLabels=22D3EE&currStreakNum=FBBF24&sideNums=A78BFA&dates=9CA3AF"/>
 
 <br/>
 
 ### 📈 Contribution Activity
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rahi022&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=ffffff&area=true&hide_border=true&custom_title=My%20Contribution%20Graph"/>
+<img width="100%" src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="GitHub Contribution Activity"/>
 
 </div>
 
-### 📌 Understanding My GitHub Stats
+---
+
+## 📌 Understanding My GitHub Statistics
 
 | Metric | Meaning |
 |---|---|
-| ⭐ Stars | Stars received by your repositories |
-| 💻 Commits | Code changes committed |
-| 🔀 Pull Requests | Contributions submitted through PRs |
-| 🐛 Issues | Issues created across repositories |
-| 🌍 Contributions | Contributions to other repositories |
+| ⭐ Total Stars | Stars received by your repositories |
+| 💻 Commits | Recorded code changes |
+| 🔀 Pull Requests | Code contributions submitted through PRs |
+| 🐛 Issues | Issues created on GitHub |
+| 🌍 Contributions | Your recorded contribution activity |
 | 🔥 Streak | Consecutive days with qualifying contributions |
-| 💡 Top Languages | Languages detected in your repositories |
-
-</div>
-
+| 💡 Most Used Languages | Languages detected in your repositories |
 
 ---
+
+<!-- ================= CONNECT ================= -->
 
 ## 🤝 Let's Connect
 
@@ -268,17 +325,31 @@ I enjoy building intelligent applications, developing scalable backend systems, 
 
 I'm always interested in learning, building meaningful projects and connecting with fellow developers.
 
+<br/>
+
 <a href="https://www.linkedin.com/in/rahi-patel-277637318">
-<img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-101827?style=for-the-badge&logo=linkedin&logoColor=22D3EE"/>
+</a>
+
+<a href="mailto:rahip7349@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact_Me-101827?style=for-the-badge&logo=gmail&logoColor=FB7185"/>
 </a>
 
 <a href="https://github.com/Rahi022">
-<img src="https://img.shields.io/badge/GitHub-Follow_My_Work-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-Follow_My_Work-101827?style=for-the-badge&logo=github&logoColor=A78BFA"/>
 </a>
 
 <br/><br/>
 
+<img src="https://img.shields.io/badge/THANKS_FOR_VISITING-A78BFA?style=for-the-badge"/>
+
+<br/><br/>
+
 **"Building technology that turns ideas into impact."**
+
+<br/>
+
+<!-- ORIGINAL FOOTER ANIMATION - UNCHANGED -->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%"/>
 
